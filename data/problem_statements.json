@@ -1,0 +1,27 @@
+[
+  {
+    "id": 1,
+    "title": "Crop Disease Detection",
+    "statement": "Develop an AI-based system to detect diseases in crops using images of plant leaves."
+  },
+  {
+    "id": 2,
+    "title": "Smart Waste Management",
+    "statement": "Develop a smart waste management system using technology to improve waste collection and segregation."
+  },
+  {
+    "id": 3,
+    "title": "Traffic Management",
+    "statement": "Develop an intelligent traffic management system to reduce congestion and improve urban transportation."
+  },
+  {
+    "id": 4,
+    "title": "Healthcare Assistance",
+    "statement": "Develop an AI-powered healthcare assistance platform for providing preliminary health information to users."
+  },
+  {
+    "id": 5,
+    "title": "Agricultural Plant Monitoring",
+    "statement": "Develop a computer vision system to identify plant diseases from photographs and assist farmers in monitoring crop health."
+  }
+]
